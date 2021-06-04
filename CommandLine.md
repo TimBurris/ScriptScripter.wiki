@@ -1,4 +1,4 @@
-##O verview
+## Overview
 The ScriptScripter.Command executable is used to apply database scripts in batch/service mode, without a UI.  If run in a UI environment you'll see the typical Console screen with out the output shown, otherwise it will just run silently and never wait for user interaction.
 
 ## Example use
