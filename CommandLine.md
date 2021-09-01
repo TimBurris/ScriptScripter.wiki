@@ -22,7 +22,8 @@ _${specialfolder:folder=CommonApplicationData}\ScriptScripter.Command\app-logs.$
 
 For more details on logging targets view the NLog config file Wiki
 https://github.com/nlog/nlog/wiki/Configuration-file
-##Command Line Parameters
+
+## Command Line Parameters
   **-f, --scriptfilepath**       _Required_
 The full path to the script file that is to be applied
 
